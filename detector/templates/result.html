@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Real-Time Object Detection</title>
+</head>
+<body>
+
+<h1>Real-Time Object Detection Result</h1>
+
+<h2>Detected Image</h2>
+
+<img src="/media/{{ output_image }}" width="700">
+
+<h2>Detected Objects & Accuracy</h2>
+
+{% if objects %}
+<ul>
+    {% for obj in objects %}
+        <li>
+            <strong>{{ obj.name }}</strong> — {{ obj.confidence }}
+        </li>
+    {% endfor %}
+</ul>
+{% else %}
+<p>No objects detected.</p>
+{% endif %}
+
+<br>
+
+<a href="/">🔄 Detect Another Image</a>
+
+</body>
+</html>

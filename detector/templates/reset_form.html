@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<body style="background:#0f172a; color:white; text-align:center; margin-top:100px;">
+
+<h2>Set New Password</h2>
+
+<form method="post">
+{% csrf_token %}
+{{ form.as_p }}
+<button type="submit">Reset Password</button>
+</form>
+
+</body>
+</html>
